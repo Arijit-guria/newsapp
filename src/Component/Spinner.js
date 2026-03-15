@@ -1,4 +1,4 @@
-import React, { Component } from 'react'
+import React  from 'react'
 import Ajax_loader from './Ajax_loader.gif'
 
 const Spinner=()=>{
